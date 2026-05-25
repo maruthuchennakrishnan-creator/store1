@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard - Stackly</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f1eb;
+            color: #333;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 260px;
+            height: 100vh;
+            background: white;
+            border-right: 1px solid #e0e0e0;
+            padding: 30px 20px;
+            overflow-y: auto;
+            z-index: 1000;
+        }
+
+        .sidebar-logo {
+            height: 50px;
+            width: auto;
+            margin-bottom: 40px;
+            display: block;
+        }
+
+        .sidebar-nav {
+            list-style: none;
+        }
+
+        .sidebar-nav li {
+            margin-bottom: 10px;
+        }
+
+        .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 15px;
+            color: #666;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .sidebar-nav a:hover {
+            background: #f9f9f9;
+            color: #c8a96b;
+        }
+
+        .sidebar-nav a.active {
+            background: #c8a96b;
+            color: white;
+        }
+
+        .sidebar-nav i {
+            width: 20px;
+            text-align: center;
+        }
+
+        .sidebar-footer {
+            position: absolute;
+            bottom: 30px;
+            left: 20px;
+            right: 20px;
+        }
+
+        .logout-btn {
+            width: 100%;
+            padding: 12px;
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+
+        .logout-btn:hover {
+            background: #333;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 260px;
+            padding: 40px;
+            min-height: 100vh;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .dashboard-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: #1a1a1a;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .user-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #c8a96b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .user-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-icon {
+            font-size: 32px;
+            color: #c8a96b;
+            margin-bottom: 15px;
+        }
+
+        .stat-label {
+            font-size: 13px;
+            text-transform: uppercase;
+            color: #888;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        /* Recent Orders */
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: #1a1a1a;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 15px;
+        }
+
+        .orders-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .orders-table thead {
+            background: #f9f9f9;
+        }
+
+        .orders-table th {
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: #666;
+            letter-spacing: 0.5px;
+        }
+
+        .orders-table td {
+            padding: 15px;
+            border-top: 1px solid #f0f0f0;
+            font-size: 14px;
+        }
+
+        .order-id {
+            color: #c8a96b;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .status-delivered {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .status-pending {
+            background: #fff3e0;
+            color: #e65100;
+        }
+
+        .status-processing {
+            background: #e3f2fd;
+            color: #1565c0;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #888;
+        }
+
+        .empty-state i {
+            font-size: 60px;
+            color: #ddd;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .empty-state p {
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #c8a96b;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: #a88a4e;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 200px;
+            }
+
+            .main-content {
+                margin-left: 200px;
+                padding: 30px;
+            }
+
+            .dashboard-header h1 {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+                padding: 20px;
+            }
+
+            .sidebar-footer {
+                position: static;
+                margin-top: 20px;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .orders-table {
+                font-size: 12px;
+            }
+
+            .orders-table th,
+            .orders-table td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <img src="assets/stackly.webp" alt="Stackly Logo" class="sidebar-logo">
+        
+        <nav class="sidebar-nav">
+            <li><a href="#" class="nav-link active" onclick="showSection('dashboard', event)"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('orders', event)"><i class="fa-solid fa-receipt"></i> My Orders</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('wishlist', event)"><i class="fa-solid fa-heart"></i> Wishlist</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('profile', event)"><i class="fa-solid fa-user"></i> Profile</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('addresses', event)"><i class="fa-solid fa-map-location-dot"></i> Addresses</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('payments', event)"><i class="fa-solid fa-credit-card"></i> Payments</a></li>
+            <li><a href="#" class="nav-link" onclick="showSection('settings', event)"><i class="fa-solid fa-gear"></i> Settings</a></li>
+        </nav>
+
+        <div class="sidebar-footer">
+            <button class="logout-btn" onclick="handleLogout()">Logout</button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Dashboard Section -->
+        <div id="dashboard-section" class="content-section active">
+            <div class="dashboard-header">
+                <h1>My Dashboard</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar">S</div>
+                    <span class="user-name" id="userName">Welcome!</span>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-box"></i></div>
+                    <div class="stat-label">Total Orders</div>
+                    <div class="stat-value">12</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-heart"></i></div>
+                    <div class="stat-label">Wishlist Items</div>
+                    <div class="stat-value">8</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                    <div class="stat-label">Total Spent</div>
+                    <div class="stat-value">$3,450</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                    <div class="stat-label">VIP Points</div>
+                    <div class="stat-value">2,340</div>
+                </div>
+            </div>
+
+            <!-- Recent Orders Section -->
+            <div class="section">
+                <h2>Recent Orders</h2>
+                <div class="empty-state">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                    <p>No orders yet. Start shopping our exclusive collection!</p>
+                    <a href="index.html#trending" class="btn-primary" style="margin-top: 20px;">Browse Collection</a>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="section">
+                <h2>Quick Actions</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <a href="index.html#trending" class="btn-primary" style="text-align: center;">Continue Shopping</a>
+                    <button class="btn-primary" style="text-align: center; background: #666;" onclick="showSection('profile', event)">Update Profile</button>
+                    <button class="btn-primary" style="text-align: center; background: #999;">Contact Support</button>
+                    <button class="btn-primary" style="text-align: center; background: #c8a96b;">View Rewards</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Orders Section -->
+        <div id="orders-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>My Orders</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar2">S</div>
+                    <span class="user-name" id="userName2">My Orders</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Order History</h2>
+                <div class="empty-state">
+                    <i class="fa-solid fa-receipt"></i>
+                    <p>You haven't placed any orders yet.</p>
+                    <a href="index.html#trending" class="btn-primary" style="margin-top: 20px;">Start Shopping</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wishlist Section -->
+        <div id="wishlist-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>My Wishlist</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar3">S</div>
+                    <span class="user-name" id="userName3">Wishlist</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Saved Items</h2>
+                <div class="empty-state">
+                    <i class="fa-solid fa-heart"></i>
+                    <p>Your wishlist is empty. Add items to save for later!</p>
+                    <a href="index.html#trending" class="btn-primary" style="margin-top: 20px;">Browse Products</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Section -->
+        <div id="profile-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>My Profile</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar4">S</div>
+                    <span class="user-name" id="userName4">Profile</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Personal Information</h2>
+                <form style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 600px;">
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">First Name</label>
+                        <input type="text" id="profileFirstName" placeholder="First Name" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;">
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">Last Name</label>
+                        <input type="text" id="profileLastName" placeholder="Last Name" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;">
+                    </div>
+                    <div style="grid-column: 1 / -1;">
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">Email Address</label>
+                        <input type="email" id="profileEmail" placeholder="Email" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px;">
+                    </div>
+                    <div style="grid-column: 1 / -1;">
+                        <button type="button" class="btn-primary" onclick="saveProfile()" style="margin-top: 15px;">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Addresses Section -->
+        <div id="addresses-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>My Addresses</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar5">S</div>
+                    <span class="user-name" id="userName5">Addresses</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Saved Addresses</h2>
+                <div class="empty-state">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <p>No addresses saved yet. Add a delivery address.</p>
+                    <button class="btn-primary" style="margin-top: 20px;">+ Add New Address</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Payments Section -->
+        <div id="payments-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>Payment Methods</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar6">S</div>
+                    <span class="user-name" id="userName6">Payments</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Saved Payment Methods</h2>
+                <div class="empty-state">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <p>No payment methods saved. Add a payment method for faster checkout.</p>
+                    <button class="btn-primary" style="margin-top: 20px;">+ Add Payment Method</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Section -->
+        <div id="settings-section" class="content-section">
+            <div class="dashboard-header">
+                <h1>Settings</h1>
+                <div class="user-info">
+                    <div class="user-avatar" id="userAvatar7">S</div>
+                    <span class="user-name" id="userName7">Settings</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Account Settings</h2>
+                <div style="display: flex; flex-direction: column; gap: 20px; max-width: 600px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px; background: #f9f9f9; border-radius: 8px;">
+                        <span>Email Notifications</span>
+                        <input type="checkbox" checked style="width: 20px; height: 20px; cursor: pointer;">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px; background: #f9f9f9; border-radius: 8px;">
+                        <span>Order Updates</span>
+                        <input type="checkbox" checked style="width: 20px; height: 20px; cursor: pointer;">
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px; background: #f9f9f9; border-radius: 8px;">
+                        <span>Promotional Emails</span>
+                        <input type="checkbox" style="width: 20px; height: 20px; cursor: pointer;">
+                    </div>
+                    <button class="btn-primary" style="margin-top: 15px; background: #e74c3c;">Change Password</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .content-section {
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <script>
+        // Show specific section
+        function showSection(sectionId, event) {
+            if (event) {
+                event.preventDefault();
+            }
+
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Show selected section
+            const selectedSection = document.getElementById(sectionId + '-section');
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+            }
+
+            // Update active nav link
+            const navLinks = document.querySelectorAll('.sidebar-nav a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.closest('.nav-link').classList.add('active');
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Load user data on page load
+        window.addEventListener('load', function() {
+            const user = JSON.parse(localStorage.getItem('user'));
+            if (!user || !user.isLoggedIn) {
+                window.location.href = 'login.html';
+                return;
+            }
+
+            // Display user name
+            const displayName = user.firstName ? user.firstName.charAt(0).toUpperCase() : 'C';
+            const userName = user.firstName ? `Welcome, ${user.firstName}!` : 'Welcome to your Dashboard!';
+            
+            document.getElementById('userAvatar').textContent = displayName;
+            document.getElementById('userName').textContent = userName;
+
+            // Load profile info if available
+            if (user.firstName) {
+                document.getElementById('profileFirstName').value = user.firstName;
+            }
+            if (user.lastName) {
+                document.getElementById('profileLastName').value = user.lastName;
+            }
+            if (user.email) {
+                document.getElementById('profileEmail').value = user.email;
+            }
+        });
+
+        // Handle logout
+        function handleLogout() {
+            if (confirm('Are you sure you want to logout?')) {
+                localStorage.removeItem('user');
+                window.location.href = 'index.html';
+            }
+        }
+
+        // Save profile changes
+        function saveProfile() {
+            const firstName = document.getElementById('profileFirstName').value;
+            const lastName = document.getElementById('profileLastName').value;
+            const email = document.getElementById('profileEmail').value;
+
+            const user = JSON.parse(localStorage.getItem('user'));
+            user.firstName = firstName;
+            user.lastName = lastName;
+            user.email = email;
+
+            localStorage.setItem('user', JSON.stringify(user));
+            alert('Profile updated successfully!');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA & Co. | Haute Couture & Luxury Fashion</title>
+    <meta name="description" content="Immerse yourself in Aura & Co. luxury fashion collection. Curated haute couture, designer handbags, premium boots, and timeless accessories. Inspired by Ferrano Homepage 02.">
+    <meta name="keywords" content="luxury fashion, haute couture, designer brand, Ferrano, premium ecommerce, zara luxury, gucci style">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Luxury Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+             <img src="assets/stackly1.webp" alt="Stackly Logo" class="brand-logo-img" style="height: 55px; width: auto;">
+                <a href="index.html" class="brand-logo-text">
+                    <h3>Stackly</h3>
+            <div class="preloader-line-wrapper">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-counter">00</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-circle"></div>
+
+    <!-- Transparent Sticky Navbar -->
+    <header class="luxury-navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Hamburger Icon (Mobile) -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="hamburger-btn">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+
+            <!-- Brand Logo (Left on desktop) -->
+            <div class="nav-brand">
+                <a href="index.html" class="brand-logo-text"><img src="assets/stackly1.webp" alt="Stackly Logo" class="brand-logo-img" style="height: 55px; width: auto;"></a>
+            <h1>Stackly</h1>
+            </div>
+
+            <!-- Navigation Links (Center on desktop) -->
+            <nav class="desktop-nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navbar Icons (Right-aligned) -->
+            <div class="nav-actions">
+                <button class="nav-action-btn search-trigger-btn" aria-label="Search" id="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="nav-action-btn wishlist-trigger-btn" aria-label="Wishlist" id="wishlist-btn">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-badge bg-gold" id="wishlist-badge">0</span>
+                </button>
+                <button class="nav-action-btn cart-trigger-btn" aria-label="Shopping Cart" id="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-badge" id="cart-badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu Overlay -->
+    <div class="mobile-menu-drawer" id="mobile-menu">
+        <div class="drawer-header">
+            <h2 class="drawer-logo">AURA</h2>
+            <button class="close-drawer-btn" id="close-mobile-menu" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#collections" class="mobile-nav-link">Collections</a></li>
+                <li><a href="#categories" class="mobile-nav-link">Shop</a></li>
+                <li><a href="#lookbook" class="mobile-nav-link">Lookbook</a></li>
+                <li><a href="#flash-sale" class="mobile-nav-link">Privé Sale</a></li>
+                <li><a href="#newsletter" class="mobile-nav-link">Join Us</a></li>
+            </ul>
+        </nav>
+        <div class="drawer-footer">
+            <div class="drawer-socials">
+                <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+                <a href="404.html"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p class="drawer-legal">© 2026 AURA CO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search-btn" id="close-search" aria-label="Close search">&times;</button>
+        <div class="search-overlay-container">
+            <h2 class="search-title">WHAT ARE YOU SEARCHING FOR?</h2>
+            <form class="search-form" onsubmit="event.preventDefault();">
+                <input type="text" class="search-input" placeholder="Type here to search..." id="search-input-field" autocomplete="off">
+                <button type="submit" class="search-submit-btn" aria-label="Submit search"><i class="fa-solid fa-arrow-right-long"></i></button>
+            </form>
+            <div class="popular-searches">
+                <span>Popular:</span>
+                <a href="#trending" class="search-tag" data-tag="trench">Trench Coats</a>
+                <a href="#trending" class="search-tag" data-tag="bag">Leather Bags</a>
+                <a href="#trending" class="search-tag" data-tag="loafers">Loafers</a>
+                <a href="#trending" class="search-tag" data-tag="earrings">Accessories</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            <section style="position: relative; width: 100%; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #fff; overflow: hidden; padding: 120px 20px 80px;">
+                <!-- Background Image -->
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -2;">
+                    <img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?q=80&w=1600" alt="The Archive" style="width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: brightness(0.8);">
+                </div>
+                
+                <!-- Overlay -->
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(17,17,17,1) 100%); z-index: -1;"></div>
+
+                <span style="font-family: var(--font-heading); letter-spacing: 0.2em; font-size: 0.9rem; color: #cca052; margin-bottom: 15px; display: block; text-transform: uppercase;">PAST COLLECTIONS</span>
+                <h1 style="font-family: var(--font-heading); font-size: clamp(3rem, 6vw, 5rem); font-weight: 500; line-height: 1.1; margin-bottom: 25px;">The Archive</h1>
+                
+                <p style="font-family: var(--font-body); font-size: 1.1rem; color: #ddd; max-width: 650px; line-height: 1.6;">
+                    Explore a curated visual history of our most iconic runway shows, editorial campaigns, and limited-edition capsule collections.
+                </p>
+                
+                <div style='margin-top:40px; display:flex; gap:15px; justify-content:center;'><img src='https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=300' style='width:200px; height:300px; object-fit:cover;'><img src='https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=300' style='width:200px; height:300px; object-fit:cover;'><img src='https://images.unsplash.com/photo-1485968579580-b6d095142e6e?q=80&w=300' style='width:200px; height:300px; object-fit:cover;'></div>
+            </section>
+        </div>
+    </main>
+    <!-- 11. Footer -->
+            <footer class="luxury-footer">
+                <div class="footer-container">
+                    <div class="footer-grid">
+                        <!-- Column 1: Brand Info -->
+                        <div class="footer-col brand-col">
+                            <h3 class="footer-logo">AURA</h3>
+                            <p class="footer-description">A luxury fashion ecosystem offering meticulously curated garments engineered with artisanal precision, minimal geometries, and neutral aesthetic structures.</p>
+                            <div class="footer-socials">
+                                <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                                <a href="404.html" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                                <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Column 2: Quick Links -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">SHOP DIRECTORY</h4>
+                            <ul class="footer-links">
+                                <li><a href="#trending" data-filter="all">The Whole Collection</a></li>
+                                <li><a href="#trending" data-filter="clothing">Haute Couture Garments</a></li>
+                                <li><a href="#trending" data-filter="bags">Minimalist Leather Bags</a></li>
+                                <li><a href="#trending" data-filter="shoes">Handcrafted Footwear</a></li>
+                                <li><a href="#trending" data-filter="accessories">Fine Gold Accessories</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Column 3: Customer Care -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">CUSTOMER SERVICES</h4>
+                            <ul class="footer-links">
+                                <li><a href="#newsletter">Join Aura Circle</a></li>
+                                <li><a href="#">Bespoke Fitting Booking</a></li>
+                                <li><a href="#">Premium Courier Shipping</a></li>
+                                <li><a href="#">Bespoke Return Policies</a></li>
+                                <li><a href="#">Order Tracking System</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Column 4: Contact -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">THE ARCHIVE</h4>
+                            <address class="footer-contact-info">
+                                <p><i class="fa-solid fa-location-dot"></i> Suite 42, Avenue Montaigne, Paris, France</p>
+                                <p><i class="fa-solid fa-phone"></i> +33 (0) 1 45 67 89 00</p>
+                                <p><i class="fa-solid fa-envelope"></i> clientrelations@aura-haute.com</p>
+                                <p><i class="fa-solid fa-clock"></i> Mon - Sat: 10:00 AM - 7:00 PM</p>
+                            </address>
+                        </div>
+                    </div>
+                    
+                    <!-- Footer Divider -->
+                    <div class="footer-divider"></div>
+                    
+                    <!-- Footer Bottom Section -->
+                    <div class="footer-bottom">
+                        <p class="footer-copyright">© 2026 AURA CO. ALL RIGHTS RESERVED. POWERED BY HAUGHTINESS.</p>
+                        
+                        <!-- Premium Minimal Payment SVGs -->
+                        <div class="payment-methods">
+                            <i class="fa-brands fa-cc-visa"></i>
+                            <i class="fa-brands fa-cc-mastercard"></i>
+                            <i class="fa-brands fa-cc-amex"></i>
+                            <i class="fa-brands fa-cc-apple-pay"></i>
+                            <i class="fa-brands fa-cc-paypal"></i>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>SHOPPING BAG (<span id="cart-drawer-count">0</span>)</h3>
+            <button class="close-cart-btn" id="close-cart" aria-label="Close Shopping Bag">&times;</button>
+        </div>
+        
+        <!-- Cart Drawer Body -->
+        <div class="cart-drawer-body">
+            <!-- Free Shipping Progress Bar -->
+            <div class="free-shipping-tracker">
+                <p class="shipping-tracker-msg" id="shipping-tracker-msg">You are $200 away from Free Courier Delivery.</p>
+                <div class="tracker-progress-bar">
+                    <div class="tracker-progress-fill" id="tracker-progress-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div class="cart-items-wrapper" id="cart-items-list">
+                <!-- If Cart Empty -->
+                <div class="cart-empty-state" id="cart-empty-state">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your luxury shopping bag is empty.</p>
+                    <a href="#trending" class="btn btn-luxury-black hover-magnetic" id="drawer-continue-shopping">EXPLORE EDITIONS</a>
+                </div>
+                <!-- Dynamic Items Inserted Here by JS -->
+            </div>
+        </div>
+
+        <!-- Cart Drawer Footer -->
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="cart-subtotal-row">
+                <span class="subtotal-label">SUBTOTAL</span>
+                <span class="subtotal-amount" id="cart-subtotal-amount">$0.00</span>
+            </div>
+            <p class="cart-tax-shipping-info">Shipping and taxes calculated at private checkout.</p>
+            <button class="btn btn-luxury-black checkout-btn hover-magnetic" id="checkout-btn">PROCEED TO SECURE CHECKOUT</button>
+            <button class="btn btn-luxury-transparent continue-shopping-btn" id="continue-shopping">CONTINUE ACQUISITION</button>
+        </div>
+    </div>
+
+    <!-- Quick View Product Modal -->
+    <div class="quickview-modal" id="quickview-modal">
+        <div class="quickview-overlay" id="quickview-overlay"></div>
+        <div class="quickview-container glass-card">
+            <button class="close-quickview-btn" id="close-quickview" aria-label="Close product view">&times;</button>
+            <div class="quickview-content-grid">
+                <!-- Left: Interactive Images -->
+                <div class="quickview-gallery">
+                    <div class="quickview-main-image-wrapper">
+                        <img src="" alt="" id="qv-main-img" class="qv-main-img">
+                    </div>
+                </div>
+                
+                <!-- Right: Product Information details -->
+                <div class="quickview-details">
+                    <span class="qv-brand" id="qv-brand">AURA</span>
+                    <h2 class="qv-title" id="qv-title">Product Name</h2>
+                    
+                    <div class="qv-rating-row">
+                        <div class="rating-stars text-gold" id="qv-stars">
+                            <!-- JS will inject stars -->
+                        </div>
+                        <span class="qv-review-count">(12 client reviews)</span>
+                    </div>
+
+                    <div class="qv-price-row">
+                        <span class="qv-price-old" id="qv-price-old"></span>
+                        <span class="qv-price-new text-gold" id="qv-price-new">$0.00</span>
+                    </div>
+
+                    <p class="qv-description" id="qv-description">Extremely premium structural detail with minimal styling, designed in organic neutral materials and carefully curated to ensure unmatched tailoring standards.</p>
+
+                    <!-- Option Swatches -->
+                    <div class="qv-options">
+                        <!-- Color Swatches -->
+                        <div class="qv-option-group">
+                            <span class="option-title">FINISH COUTURE</span>
+                            <div class="swatches-row">
+                                <button class="swatch-btn active color-swatch" style="background-color: #f5f1eb;" data-value="Beige" aria-label="Beige color selection"></button>
+                                <button class="swatch-btn color-swatch" style="background-color: #111111;" data-value="Noir" aria-label="Noir color selection"></button>
+                                <button class="swatch-btn color-swatch" style="background-color: #c8a96b;" data-value="Gold" aria-label="Gold color selection"></button>
+                            </div>
+                        </div>
+                        
+                        <!-- Size Selector -->
+                        <div class="qv-option-group">
+                            <span class="option-title">SIZE</span>
+                            <div class="swatches-row size-swatches">
+                                <button class="swatch-btn size-swatch" data-value="S">S</button>
+                                <button class="swatch-btn active size-swatch" data-value="M">M</button>
+                                <button class="swatch-btn size-swatch" data-value="L">L</button>
+                                <button class="swatch-btn size-swatch" data-value="XL">XL</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity and Add to Cart -->
+                    <div class="qv-buy-actions">
+                        <div class="quantity-input-group">
+                            <button class="quantity-change-btn" id="qv-qty-minus" aria-label="Reduce quantity"><i class="fa-solid fa-minus"></i></button>
+                            <input type="number" class="quantity-val" id="qv-qty-val" value="1" min="1" readonly>
+                            <button class="quantity-change-btn" id="qv-qty-plus" aria-label="Increase quantity"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <button class="btn btn-luxury-black qv-add-to-cart-btn" id="qv-add-to-cart-action">ACQUIRE PIECE</button>
+                    </div>
+
+                    <!-- Extra details -->
+                    <div class="qv-extra-meta">
+                        <p><strong>SKU:</strong> <span id="qv-sku">AR-420-B</span></p>
+                        <p><strong>Category:</strong> <span id="qv-category">Haute Couture</span></p>
+                        <p><strong>Courier Shipping:</strong> Worldwide complimentary express delivery over $500.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Persistent Add-To-Cart Notification Alert -->
+    <div class="sticky-cart-alert" id="sticky-cart-alert">
+        <div class="alert-content">
+            <i class="fa-solid fa-circle-check text-gold"></i>
+            <span class="alert-text">Garment successfully acquired to your Shopping Bag.</span>
+        </div>
+        <button class="btn-text-luxury alert-drawer-open-btn" id="alert-drawer-open">VIEW BAG</button>
+    </div>
+
+    <!-- External Core JS Libraries via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    
+    <!-- Custom JS Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

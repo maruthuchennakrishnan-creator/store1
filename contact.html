@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Book an Appointment | AURA & Co. Luxury Fashion</title>
+    <meta name="description" content="Reach our client advisors at AURA & Co. Book a private boutique appointment, enquire about bespoke tailoring, or contact us for any assistance.">
+    <meta name="keywords" content="AURA contact, luxury boutique appointment, bespoke consultation, fashion client services">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Luxury Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-logo">AURA</h1>
+            <div class="preloader-line-wrapper">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-counter">00</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-circle"></div>
+
+    <!-- Navbar — solid on inner pages -->
+    <header class="luxury-navbar navbar-scrolled" id="navbar">
+        <div class="nav-container">
+            <!-- Hamburger (Mobile) -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="hamburger-btn">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+
+            <!-- Brand Logo (Left) -->
+            <div class="nav-brand">
+                <a href="index.html" class="brand-logo-text">
+                    <img src="assets/stackly1.webp" alt="Stackly Logo" class="brand-logo-img" style="height:50px;width:auto;">
+                </a>
+                <h1>Stackly</h1>
+            </div>
+
+            <!-- Navigation Links (Center) -->
+            <nav class="desktop-nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" style="color:var(--color-gold);">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Nav Actions (Right) -->
+            <div class="nav-actions">
+                <button class="nav-action-btn search-trigger-btn" aria-label="Search" id="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="nav-action-btn wishlist-trigger-btn" aria-label="Wishlist" id="wishlist-btn">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-badge bg-gold" id="wishlist-badge">0</span>
+                </button>
+                <button class="nav-action-btn cart-trigger-btn" aria-label="Shopping Cart" id="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-badge" id="cart-badge">0</span>
+                </button>
+                <a href="login.html" class="nav-action-btn" aria-label="Login" title="Login">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu-drawer" id="mobile-menu">
+        <div class="drawer-header">
+            <h2 class="drawer-logo">AURA</h2>
+            <button class="close-drawer-btn" id="close-mobile-menu" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+                <li><a href="about.html" class="mobile-nav-link">About</a></li>
+                <li><a href="portfolio.html" class="mobile-nav-link">Portfolio</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="blog.html" class="mobile-nav-link">Blog</a></li>
+                <li><a href="contact.html" class="mobile-nav-link" style="color:var(--color-gold);">Contact</a></li>
+                <li style="border-top:1px solid #e8e8e8;margin-top:20px;padding-top:20px;"><a href="login.html" class="mobile-nav-link"><i class="fa-solid fa-user"></i> Login</a></li>
+                <li><a href="signup.html" class="mobile-nav-link"><i class="fa-solid fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="drawer-footer">
+            <div class="drawer-socials">
+                <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+                <a href="404.html"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p class="drawer-legal">© 2026 AURA CO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search-btn" id="close-search" aria-label="Close search">&times;</button>
+        <div class="search-overlay-container">
+            <h2 class="search-title">WHAT ARE YOU SEARCHING FOR?</h2>
+            <form class="search-form" onsubmit="event.preventDefault();">
+                <input type="text" class="search-input" placeholder="Type here to search..." id="search-input-field" autocomplete="off">
+                <button type="submit" class="search-submit-btn" aria-label="Submit search"><i class="fa-solid fa-arrow-right-long"></i></button>
+            </form>
+            <div class="popular-searches">
+                <span>Popular:</span>
+                <a href="index.html#trending" class="search-tag">New Arrivals</a>
+                <a href="index.html#trending" class="search-tag">Leather Bags</a>
+                <a href="index.html#flash-sale" class="search-tag">Flash Sale</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- PAGE HERO -->
+            <section class="page-hero" aria-label="Contact Hero">
+                <div class="page-hero-bg">
+                    <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=1600" alt="AURA Boutique — Contact Us" loading="eager">
+                </div>
+                <div class="page-hero-overlay"></div>
+                <div class="page-hero-content">
+                    <span class="page-hero-label">Get In Touch</span>
+                    <h1 class="page-hero-title">Contact Us</h1>
+                    <p class="page-hero-desc">Our client advisors are available to assist with product enquiries, personal styling, bespoke tailoring consultations, and private boutique appointments.</p>
+                    <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span class="bc-sep"><i class="fa-solid fa-chevron-right" style="font-size:0.5rem;"></i></span>
+                        <span class="bc-current">Contact</span>
+                    </nav>
+                </div>
+            </section>
+
+            <!-- CONTACT SECTION -->
+            <section class="inner-page-section" id="contact-main" aria-label="Contact Information and Form">
+                <div class="inner-page-container">
+                    <div class="contact-grid">
+
+                        <!-- LEFT: Info Side -->
+                        <div class="contact-info-side">
+                            <h2>Speak with an<br><em>AURA Advisor</em></h2>
+                            <p>Whether you're enquiring about an existing order, seeking styling guidance, or arranging a private bespoke consultation — we are always at your service. Every client deserves unhurried, expert attention.</p>
+
+                            <!-- Info Cards -->
+                            <div class="contact-info-cards">
+                                <div class="contact-info-card">
+                                    <div class="contact-card-icon">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </div>
+                                    <div class="contact-card-text">
+                                        <h5>Paris Flagship</h5>
+                                        <p>15 Avenue Montaigne, 75008 Paris, France</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-card">
+                                    <div class="contact-card-icon">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </div>
+                                    <div class="contact-card-text">
+                                        <h5>Private Line</h5>
+                                        <p>+33 (0) 1 45 67 89 00<br>+971 4 320 1100 (Dubai)</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-card">
+                                    <div class="contact-card-icon">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-card-text">
+                                        <h5>Email Correspondence</h5>
+                                        <p>clientrelations@aura-haute.com<br>bespoke@aura-haute.com</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-info-card">
+                                    <div class="contact-card-icon">
+                                        <i class="fa-brands fa-whatsapp"></i>
+                                    </div>
+                                    <div class="contact-card-text">
+                                        <h5>WhatsApp Concierge</h5>
+                                        <p>Available 24/7 for VIP clients<br>Message us on +33 6 12 34 56 78</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Boutique Hours -->
+                            <div class="boutique-hours">
+                                <p style="font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;font-weight:700;color:var(--color-black);margin-bottom:1rem;">Boutique Hours — Paris</p>
+                                <table class="hours-table">
+                                    <tbody>
+                                        <tr><td>Monday – Wednesday</td><td>10:00 AM – 7:00 PM</td></tr>
+                                        <tr><td>Thursday – Friday</td><td>10:00 AM – 8:00 PM</td></tr>
+                                        <tr><td>Saturday</td><td>11:00 AM – 7:00 PM</td></tr>
+                                        <tr><td>Sunday</td><td style="color:var(--color-gold);">By Appointment Only</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div class="contact-social-row">
+                                <span class="contact-social-label">Follow the Maison</span>
+                                <div class="contact-social-icons">
+                                    <a href="404.html" class="contact-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="404.html" class="contact-social-icon" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                                    <a href="404.html" class="contact-social-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                                    <a href="404.html" class="contact-social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT: Contact Form -->
+                        <div class="contact-form-wrap">
+                            <div class="contact-form-header">
+                                <h3>Send a Message</h3>
+                                <p>We respond to all enquiries within 24 business hours.</p>
+                            </div>
+
+                            <form class="contact-form" id="contact-form" novalidate>
+                                <!-- Row 1: Name & Email -->
+                                <div class="form-row-two">
+                                    <div class="form-group">
+                                        <label class="form-label" for="contact-firstname">First Name *</label>
+                                        <input type="text" id="contact-firstname" class="form-control" placeholder="e.g. Isabelle" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="contact-lastname">Last Name *</label>
+                                        <input type="text" id="contact-lastname" class="form-control" placeholder="e.g. Moreau" required>
+                                    </div>
+                                </div>
+
+                                <!-- Row 2: Email & Phone -->
+                                <div class="form-row-two">
+                                    <div class="form-group">
+                                        <label class="form-label" for="contact-email">Email Address *</label>
+                                        <input type="email" id="contact-email" class="form-control" placeholder="your@email.com" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="contact-phone">Phone Number</label>
+                                        <input type="tel" id="contact-phone" class="form-control" placeholder="+33 6 12 34 56 78">
+                                    </div>
+                                </div>
+
+                                <!-- Subject -->
+                                <div class="form-group">
+                                    <label class="form-label" for="contact-subject">Enquiry Type *</label>
+                                    <select id="contact-subject" class="form-select" required>
+                                        <option value="" disabled selected>Select a category…</option>
+                                        <option value="order">Order Enquiry</option>
+                                        <option value="bespoke">Bespoke Tailoring Consultation</option>
+                                        <option value="appointment">Boutique Appointment</option>
+                                        <option value="styling">Personal Styling</option>
+                                        <option value="returns">Returns & Exchanges</option>
+                                        <option value="press">Press & Media</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <!-- Preferred Boutique -->
+                                <div class="form-group">
+                                    <label class="form-label" for="contact-boutique">Preferred Boutique Location</label>
+                                    <select id="contact-boutique" class="form-select">
+                                        <option value="" disabled selected>Select a location…</option>
+                                        <option value="paris">Paris — Avenue Montaigne</option>
+                                        <option value="dubai">Dubai — Mall of the Emirates</option>
+                                        <option value="newyork">New York — Fifth Avenue</option>
+                                        <option value="london">London — Sloane Street</option>
+                                        <option value="virtual">Virtual Consultation (Online)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Message -->
+                                <div class="form-group">
+                                    <label class="form-label" for="contact-message">Your Message *</label>
+                                    <textarea id="contact-message" class="form-control" placeholder="Please describe how we can assist you…" rows="5" required></textarea>
+                                </div>
+
+                                <!-- Submit -->
+                                <button type="submit" class="form-submit" id="contact-submit-btn">
+                                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+
+                                <!-- Success Message -->
+                                <div id="form-success" style="display:none;padding:1rem;background:rgba(200,169,107,0.12);border:1px solid var(--color-gold);text-align:center;">
+                                    <i class="fa-solid fa-circle-check" style="color:var(--color-gold);margin-right:8px;"></i>
+                                    <span style="color:var(--color-gold);font-size:0.85rem;letter-spacing:0.05em;">Your message has been sent. We'll be in touch within 24 hours.</span>
+                                </div>
+                            </form>
+                        </div>
+
+                    </div><!-- /.contact-grid -->
+                </div>
+            </section>
+
+            <!-- BOUTIQUE LOCATIONS STRIP -->
+            <section class="inner-page-section bg-soft" aria-label="Boutique Locations">
+                <div class="inner-page-container">
+                    <div class="inner-section-header">
+                        <span class="inner-section-pretitle">Our Maisons</span>
+                        <h2 class="inner-section-title">Visit a Boutique</h2>
+                        <div class="inner-gold-divider"></div>
+                    </div>
+
+                    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2rem;">
+
+                        <!-- Paris -->
+                        <div style="position:relative;height:320px;overflow:hidden;cursor:pointer;" onmouseover="this.querySelector('img').style.transform='scale(1.06)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
+                            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=700" alt="Paris Boutique" style="width:100%;height:100%;object-fit:cover;transition:transform 0.8s ease;filter:brightness(0.65);">
+                            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,0.85),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.8rem;">
+                                <span style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--color-gold);font-weight:600;margin-bottom:6px;">FLAGSHIP</span>
+                                <h3 style="font-family:var(--font-heading);font-size:1.3rem;color:#fff;font-weight:500;margin-bottom:6px;">Paris</h3>
+                                <p style="font-size:0.8rem;color:rgba(255,255,255,0.7);margin:0;">15 Avenue Montaigne, 75008</p>
+                            </div>
+                        </div>
+
+                        <!-- Dubai -->
+                        <div style="position:relative;height:320px;overflow:hidden;cursor:pointer;" onmouseover="this.querySelector('img').style.transform='scale(1.06)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
+                            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=700" alt="Dubai Boutique" style="width:100%;height:100%;object-fit:cover;transition:transform 0.8s ease;filter:brightness(0.65);">
+                            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,0.85),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.8rem;">
+                                <span style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--color-gold);font-weight:600;margin-bottom:6px;">MIDDLE EAST</span>
+                                <h3 style="font-family:var(--font-heading);font-size:1.3rem;color:#fff;font-weight:500;margin-bottom:6px;">Dubai</h3>
+                                <p style="font-size:0.8rem;color:rgba(255,255,255,0.7);margin:0;">Mall of the Emirates, Level 1</p>
+                            </div>
+                        </div>
+
+                        <!-- New York -->
+                        <div style="position:relative;height:320px;overflow:hidden;cursor:pointer;" onmouseover="this.querySelector('img').style.transform='scale(1.06)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
+                            <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=700" alt="New York Boutique" style="width:100%;height:100%;object-fit:cover;transition:transform 0.8s ease;filter:brightness(0.65);">
+                            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,0.85),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.8rem;">
+                                <span style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--color-gold);font-weight:600;margin-bottom:6px;">AMERICAS</span>
+                                <h3 style="font-family:var(--font-heading);font-size:1.3rem;color:#fff;font-weight:500;margin-bottom:6px;">New York</h3>
+                                <p style="font-size:0.8rem;color:rgba(255,255,255,0.7);margin:0;">712 Fifth Avenue, Manhattan</p>
+                            </div>
+                        </div>
+
+                        <!-- London -->
+                        <div style="position:relative;height:320px;overflow:hidden;cursor:pointer;" onmouseover="this.querySelector('img').style.transform='scale(1.06)'" onmouseout="this.querySelector('img').style.transform='scale(1)'">
+                            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=700" alt="London Boutique" style="width:100%;height:100%;object-fit:cover;transition:transform 0.8s ease;filter:brightness(0.65);">
+                            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,0.85),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.8rem;">
+                                <span style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--color-gold);font-weight:600;margin-bottom:6px;">EUROPE</span>
+                                <h3 style="font-family:var(--font-heading);font-size:1.3rem;color:#fff;font-weight:500;margin-bottom:6px;">London</h3>
+                                <p style="font-size:0.8rem;color:rgba(255,255,255,0.7);margin:0;">18 Sloane Street, Chelsea</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="luxury-footer">
+                <div class="footer-container">
+                    <div class="footer-grid">
+                        <div class="footer-col brand-col">
+                            <h3 class="footer-logo">AURA</h3>
+                            <p class="footer-description">A luxury fashion ecosystem offering meticulously curated garments engineered with artisanal precision, minimal geometries, and neutral aesthetic structures.</p>
+                            <div class="footer-socials">
+                                <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                                <a href="404.html" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                                <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                        <div class="footer-col">
+                            <h4 class="footer-title">NAVIGATION</h4>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="services.html">Services</a></li>
+                                <li><a href="portfolio.html">Portfolio</a></li>
+                                <li><a href="blog.html">The Journal</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col">
+                            <h4 class="footer-title">CUSTOMER SERVICES</h4>
+                            <ul class="footer-links">
+                                <li><a href="faq.html">FAQ &amp; Client Care</a></li>
+                                <li><a href="contact.html">Book Appointment</a></li>
+                                <li><a href="404.html">Premium Shipping</a></li>
+                                <li><a href="404.html">Return Policy</a></li>
+                                <li><a href="404.html">Order Tracking</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col">
+                            <h4 class="footer-title">THE ARCHIVE</h4>
+                            <address class="footer-contact-info">
+                                <p><i class="fa-solid fa-location-dot"></i> Suite 42, Avenue Montaigne, Paris</p>
+                                <p><i class="fa-solid fa-phone"></i> +33 (0) 1 45 67 89 00</p>
+                                <p><i class="fa-solid fa-envelope"></i> clientrelations@aura-haute.com</p>
+                                <p><i class="fa-solid fa-clock"></i> Mon–Sat: 10:00 AM – 7:00 PM</p>
+                            </address>
+                        </div>
+                    </div>
+                    <div class="footer-divider"></div>
+                    <div class="footer-bottom">
+                        <p class="footer-copyright">© 2026 AURA CO. ALL RIGHTS RESERVED.</p>
+                        <div class="payment-methods">
+                            <i class="fa-brands fa-cc-visa"></i>
+                            <i class="fa-brands fa-cc-mastercard"></i>
+                            <i class="fa-brands fa-cc-amex"></i>
+                            <i class="fa-brands fa-cc-apple-pay"></i>
+                            <i class="fa-brands fa-cc-paypal"></i>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div><!-- /#smooth-content -->
+    </main>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>SHOPPING BAG (<span id="cart-drawer-count">0</span>)</h3>
+            <button class="close-cart-btn" id="close-cart" aria-label="Close Shopping Bag">&times;</button>
+        </div>
+        <div class="cart-drawer-body">
+            <div class="free-shipping-tracker">
+                <p class="shipping-tracker-msg" id="shipping-tracker-msg">You are $200 away from Free Courier Delivery.</p>
+                <div class="tracker-progress-bar">
+                    <div class="tracker-progress-fill" id="tracker-progress-fill" style="width:0%;"></div>
+                </div>
+            </div>
+            <div class="cart-items-wrapper" id="cart-items-list">
+                <div class="cart-empty-state" id="cart-empty-state">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your luxury shopping bag is empty.</p>
+                    <a href="index.html#trending" class="btn btn-luxury-black" id="drawer-continue-shopping">EXPLORE EDITIONS</a>
+                </div>
+            </div>
+        </div>
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="cart-subtotal-row">
+                <span class="subtotal-label">SUBTOTAL</span>
+                <span class="subtotal-amount" id="cart-subtotal-amount">$0.00</span>
+            </div>
+            <p class="cart-tax-shipping-info">Shipping and taxes calculated at checkout.</p>
+            <button class="btn btn-luxury-black checkout-btn" id="checkout-btn">PROCEED TO CHECKOUT</button>
+            <button class="btn btn-luxury-transparent continue-shopping-btn" id="continue-shopping">CONTINUE SHOPPING</button>
+        </div>
+    </div>
+
+    <!-- Cart Alert -->
+    <div class="sticky-cart-alert" id="sticky-cart-alert">
+        <div class="alert-content">
+            <i class="fa-solid fa-circle-check text-gold"></i>
+            <span class="alert-text">Item added to your Shopping Bag.</span>
+        </div>
+        <button class="btn-text-luxury alert-drawer-open-btn" id="alert-drawer-open">VIEW BAG</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="app.js"></script>
+
+    <!-- Contact Form Script -->
+    <script>
+    (function() {
+        const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('contact-submit-btn');
+        const successMsg = document.getElementById('form-success');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Basic validation
+            const required = form.querySelectorAll('[required]');
+            let valid = true;
+            required.forEach(field => {
+                if (!field.value.trim()) {
+                    field.style.borderColor = '#e74c3c';
+                    valid = false;
+                } else {
+                    field.style.borderColor = '';
+                }
+            });
+
+            if (!valid) return;
+
+            // Simulate submission
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending…';
+            submitBtn.disabled = true;
+
+            setTimeout(() => {
+                submitBtn.style.display = 'none';
+                successMsg.style.display = 'block';
+                form.reset();
+            }, 1800);
+        });
+
+        // Remove error highlight on input
+        form.querySelectorAll('.form-control, .form-select').forEach(el => {
+            el.addEventListener('input', function() {
+                this.style.borderColor = '';
+            });
+        });
+    })();
+    </script>
+</body>
+</html>

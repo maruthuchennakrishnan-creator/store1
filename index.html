@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA & Co. | Haute Couture & Luxury Fashion</title>
+    <meta name="description" content="Immerse yourself in Aura & Co. luxury fashion collection. Curated haute couture, designer handbags, premium boots, and timeless accessories. Inspired by Ferrano Homepage 02.">
+    <meta name="keywords" content="luxury fashion, haute couture, designer brand, Ferrano, premium ecommerce, zara luxury, gucci style">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Luxury Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-logo"><img src="assets/stackly1.webp" alt="Stackly Logo" class="preloader-logo-img" style="height: 70px; width: auto;"></h1>
+            <h1>Stackly</h1>
+            <div class="preloader-line-wrapper">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-counter">00</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-circle"></div>
+
+    <!-- Transparent Sticky Navbar -->
+    <header class="luxury-navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Hamburger Icon (Mobile) -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="hamburger-btn">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+
+            <!-- Brand Logo (Left on desktop) -->
+            <div class="nav-brand">
+                <a href="index.html" class="brand-logo-text"><img src="stackly1.webp" alt="Stackly Logo" class="brand-logo-img" style="height: 55px; width: auto;"></a>
+            <h1>Stackly</h1>
+            </div>
+
+            <!-- Navigation Links (Center on desktop) -->
+            <nav class="desktop-nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navbar Icons (Right-aligned) -->
+            <div class="nav-actions">
+                <button class="nav-action-btn search-trigger-btn" aria-label="Search" id="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="nav-action-btn wishlist-trigger-btn" aria-label="Wishlist" id="wishlist-btn">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="action-badge bg-gold" id="wishlist-badge">0</span>
+                </button>
+                <button class="nav-action-btn cart-trigger-btn" aria-label="Shopping Cart" id="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="action-badge" id="cart-badge">0</span>
+                </button>
+                <a href="login.html" class="nav-action-btn" aria-label="Login" title="Login">
+                    <i class="fa-solid fa-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu Overlay -->
+    <div class="mobile-menu-drawer" id="mobile-menu">
+        <div class="drawer-header">
+            <h2 class="drawer-logo"><img src="stackly.webp" alt="Stackly Logo" class="drawer-logo-img" style="height: 55px; width: auto;"></h2>
+            <button class="close-drawer-btn" id="close-mobile-menu" aria-label="Close menu">&times;</button>
+        </div>
+        <nav class="mobile-nav">
+            <ul class="mobile-nav-list">
+                <li><a href="#collections" class="mobile-nav-link">Collections</a></li>
+                <li><a href="#categories" class="mobile-nav-link">Shop</a></li>
+                <li><a href="#lookbook" class="mobile-nav-link">Lookbook</a></li>
+                <li><a href="#flash-sale" class="mobile-nav-link">Privé Sale</a></li>
+                <li><a href="#newsletter" class="mobile-nav-link">Join Us</a></li>
+                <li style="border-top: 1px solid #ddd; margin-top: 20px; padding-top: 20px;"><a href="login.html" class="mobile-nav-link"><i class="fa-solid fa-user"></i> Login</a></li>
+                <li><a href="signup.html" class="mobile-nav-link"><i class="fa-solid fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="drawer-footer">
+            <div class="drawer-socials">
+                <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+                <a href="404.html"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p class="drawer-legal">© 2026 AURA CO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search-btn" id="close-search" aria-label="Close search">&times;</button>
+        <div class="search-overlay-container">
+            <h2 class="search-title">WHAT ARE YOU SEARCHING FOR?</h2>
+            <form class="search-form" onsubmit="event.preventDefault();">
+                <input type="text" class="search-input" placeholder="Type here to search..." id="search-input-field" autocomplete="off">
+                <button type="submit" class="search-submit-btn" aria-label="Submit search"><i class="fa-solid fa-arrow-right-long"></i></button>
+            </form>
+            <div class="popular-searches">
+                <span>Popular:</span>
+                <a href="#trending" class="search-tag" data-tag="trench">Trench Coats</a>
+                <a href="#trending" class="search-tag" data-tag="bag">Leather Bags</a>
+                <a href="#trending" class="search-tag" data-tag="loafers">Loafers</a>
+                <a href="#trending" class="search-tag" data-tag="earrings">Accessories</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- 1. Hero Section Slider -->
+            <section class="hero-section" id="collections">
+                <div class="swiper hero-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide hero-slide">
+                            <div class="hero-image-wrapper">
+                                <img src="hero_female.webp" alt="AURA Spring Summer Couture" class="hero-bg-img">
+                            </div>
+                            <div class="hero-overlay"></div>
+                            <div class="hero-text-content">
+                                <span class="hero-subtitle fade-in-up">SPRING / SUMMER '26</span>
+                                <h1 class="hero-title fade-in-up">The Silk<br>Artistry</h1>
+                                <p class="hero-description fade-in-up">Explore structural simplicity and neutral aesthetics. Tailored cuts engineered for high elegance.</p>
+                                <div class="hero-actions fade-in-up">
+                                    <a href="#trending" class="btn btn-luxury-white hover-magnetic">DISCOVER COLLECTION <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="#lookbook" class="btn btn-luxury-transparent hover-magnetic">VIEW EDITORIAL</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide hero-slide">
+                            <div class="hero-image-wrapper">
+                                <img src="hero_male.webp" alt="L'Homme Autumn Couture" class="hero-bg-img">
+                            </div>
+                            <div class="hero-overlay"></div>
+                            <div class="hero-text-content">
+                                <span class="hero-subtitle fade-in-up">L'HOMME EDITORIAL</span>
+                                <h1 class="hero-title fade-in-up">Noble<br>Minimalism</h1>
+                                <p class="hero-description fade-in-up">A curated selection of oversized trench coats, raw structured suiting, and luxurious knitwear.</p>
+                                <div class="hero-actions fade-in-up">
+                                    <a href="#trending" class="btn btn-luxury-white hover-magnetic">SHOP THE EDIT <i class="fa-solid fa-arrow-right-long"></i></a>
+                                    <a href="#lookbook" class="btn btn-luxury-transparent hover-magnetic">EXPLORE LOOKBOOK</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Swiper Pagination / Navigation -->
+                    <div class="swiper-pagination hero-pagination"></div>
+                    <div class="hero-nav-arrow hero-prev-btn"><i class="fa-solid fa-chevron-left"></i></div>
+                    <div class="hero-nav-arrow hero-next-btn"><i class="fa-solid fa-chevron-right"></i></div>
+                    
+                    <!-- Bottom Scrolling Indicator -->
+                    <a href="#categories" class="hero-scroll-indicator">
+                        <span class="scroll-text">SCROLL TO SHOP</span>
+                        <div class="scroll-line-container">
+                            <div class="scroll-line-fill"></div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 2. Featured Categories Section -->
+            <section class="categories-section" id="categories">
+                <div class="section-container">
+                    <div class="section-header-centered">
+                        <span class="section-pre-title">CURATED EDITIONS</span>
+                        <h2 class="section-main-title text-black">Shop By Category</h2>
+                        <div class="section-gold-divider"></div>
+                        <p class="section-intro-text">Explore our meticulously curated collections spanning haute couture, luxury accessories, and designer footwear. Each category showcases artisanal precision and timeless elegance engineered for the discerning connoisseur.</p>
+                    </div>
+                    
+                    <!-- Primary Category Grid - Featured Collections -->
+                    <div class="categories-primary-grid">
+                        <!-- Left Big Box: Women -->
+                        <a href="#trending" class="category-card category-card-large" data-category="clothing">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=800" alt="Women Couture Collection" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <span class="category-count">142 ITEMS</span>
+                                <h3 class="category-name">Women Couture</h3>
+                                <span class="category-cta">EXPLORE NOW <i class="fa-solid fa-arrow-right-long"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- Center Column - 3 Medium Cards -->
+                        <div class="category-column-center">
+                            <!-- Premium Shoes -->
+                            <a href="#trending" class="category-card category-card-medium" data-category="shoes">
+                                <div class="category-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600" alt="Designer Footwear" class="category-img" loading="lazy">
+                                </div>
+                                <div class="category-overlay"></div>
+                                <div class="category-content">
+                                    <span class="category-count">64 ITEMS</span>
+                                    <h3 class="category-name">Premium Shoes</h3>
+                                    <span class="category-cta">EXPLORE <i class="fa-solid fa-arrow-right-long"></i></span>
+                                </div>
+                            </a>
+
+                            <!-- Couture Bags -->
+                            <a href="#trending" class="category-card category-card-medium" data-category="bags">
+                                <div class="category-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600" alt="Luxury Leather Handbags" class="category-img" loading="lazy">
+                                </div>
+                                <div class="category-overlay"></div>
+                                <div class="category-content">
+                                    <span class="category-count">38 ITEMS</span>
+                                    <h3 class="category-name">Couture Bags</h3>
+                                    <span class="category-cta">EXPLORE <i class="fa-solid fa-arrow-right-long"></i></span>
+                                </div>
+                            </a>
+
+                            <!-- Fine Details -->
+                            <a href="#trending" class="category-card category-card-medium" data-category="accessories">
+                                <div class="category-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1509319117193-57bab727e09d?q=80&w=600" alt="Luxury Accessories" class="category-img" loading="lazy">
+                                </div>
+                                <div class="category-overlay"></div>
+                                <div class="category-content">
+                                    <span class="category-count">56 ITEMS</span>
+                                    <h3 class="category-name">Fine Details</h3>
+                                    <span class="category-cta">EXPLORE <i class="fa-solid fa-arrow-right-long"></i></span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Right Big Box: Men -->
+                        <a href="#trending" class="category-card category-card-large" data-category="clothing">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800" alt="Men Couture Collection" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <span class="category-count">89 ITEMS</span>
+                                <h3 class="category-name">L'Homme Selection</h3>
+                                <span class="category-cta">EXPLORE NOW <i class="fa-solid fa-arrow-right-long"></i></span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Secondary Categories Grid -->
+                    <div class="categories-secondary-header">
+                        <h3>EXPLORE MORE CATEGORIES</h3>
+                    </div>
+
+                    <div class="categories-secondary-grid">
+                        <!-- Fine Jewelry -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=500" alt="Fine Jewelry" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Fine Jewelry</h4>
+                                <span class="category-count-small">42 Items</span>
+                            </div>
+                        </a>
+
+                        <!-- Eyewear -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=500" alt="Luxury Sunglasses" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Eyewear</h4>
+                                <span class="category-count-small">28 Items</span>
+                            </div>
+                        </a>
+
+                        <!-- Luxury Watches -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=500" alt="Luxury Watches" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Luxury Watches</h4>
+                                <span class="category-count-small">31 Items</span>
+                            </div>
+                        </a>
+
+                        <!-- Silk Scarves -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=500" alt="Silk Scarves" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Silk Scarves</h4>
+                                <span class="category-count-small">35 Items</span>
+                            </div>
+                        </a>
+
+                        <!-- Designer Belts -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=500" alt="Designer Belts" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Designer Belts</h4>
+                                <span class="category-count-small">24 Items</span>
+                            </div>
+                        </a>
+
+                        <!-- Fragrances -->
+                        <a href="#trending" class="category-card category-card-small" data-category="accessories">
+                            <div class="category-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1585708372795-c93b203e26d1?q=80&w=500" alt="Luxury Fragrances" class="category-img" loading="lazy">
+                            </div>
+                            <div class="category-overlay"></div>
+                            <div class="category-content">
+                                <h4 class="category-name-small">Fragrances</h4>
+                                <span class="category-count-small">19 Items</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Trending Products Grid (With Interactive AJAX Filtering) -->
+            <section class="trending-section" id="trending">
+                <div class="section-container">
+                    <div class="section-header-centered">
+                        <span class="section-pre-title">THE AURA EDIT</span>
+                        <h2 class="section-main-title text-black">Trending Editions</h2>
+                        <div class="section-gold-divider"></div>
+                    </div>
+
+                    <!-- Instant Filter Bar -->
+                    <div class="product-filter-bar">
+                        <button class="filter-btn active" data-filter="all">ALL COLLECTIONS</button>
+                        <button class="filter-btn" data-filter="clothing">CLOTHING</button>
+                        <button class="filter-btn" data-filter="bags">COUTURE BAGS</button>
+                        <button class="filter-btn" data-filter="shoes">DESIGNER SHOES</button>
+                        <button class="filter-btn" data-filter="accessories">ACCESSORIES</button>
+                    </div>
+
+                    <!-- Dynamic Product Grid -->
+                    <div class="product-grid" id="main-product-grid">
+                        <!-- Dynamic items loaded by app.js. Formatted as elegant product cards. -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Collection Banner Section (Split Image Layout) -->
+            <section class="collection-banner-section">
+                <div class="banner-split-container">
+                    <!-- Left Splitted Side: Editorial Model -->
+                    <div class="banner-split-image">
+                        <div class="banner-bg-wrapper">
+                            <!-- Using standard high-end editorial model image -->
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800" alt="Summer Resort Edit" class="banner-img" loading="lazy">
+                        </div>
+                        <div class="banner-image-overlay"></div>
+                    </div>
+                    
+                    <!-- Right Splitted Side: Promotional Premium Box -->
+                    <div class="banner-split-content">
+                        <div class="banner-inner-box">
+                            <span class="banner-tag">EXCLUSIVE ACCESS</span>
+                            <h2 class="banner-heading">The Resort Resortwear Edit '26</h2>
+                            <p class="banner-text">Indulge in free-flowing fabrics, high-contour styling, and organic neutral fabrics specifically formulated for coastal evenings and yachting leisure.</p>
+                            
+                            <!-- Small dynamic counter block -->
+                            <div class="editorial-stats-row">
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                                    <span class="stat-label">Organic Italian Silk</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="24">0</span><span class="stat-plus">k</span>
+                                    <span class="stat-label">Stitch Precision Gold</span>
+                                </div>
+                            </div>
+
+                            <a href="#trending" class="btn btn-luxury-black hover-magnetic">ACQUIRE PRIVATE LOOKS <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. New Arrivals Carousel (Horizontal Swiper.js Slider) -->
+            <section class="new-arrivals-section">
+                <div class="section-container">
+                    <div class="section-header-split">
+                        <div class="header-left">
+                            <span class="section-pre-title">JUST IN</span>
+                            <h2 class="section-main-title text-black">New Arrivals</h2>
+                        </div>
+                        <div class="header-right">
+                            <a href="#trending" class="btn-text-luxury">VIEW ALL PRODUCTS <i class="fa-solid fa-arrow-right-long"></i></a>
+                            <div class="swiper-navigation-wrapper">
+                                <button class="swiper-nav-arrow arrivals-prev-btn" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="swiper-nav-arrow arrivals-next-btn" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Swiper Carousel Container -->
+                    <div class="swiper arrivals-swiper">
+                        <div class="swiper-wrapper" id="arrivals-product-carousel">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Flash Sale Section (Dark luxury background, countdown, animated spotlight) -->
+            <section class="flash-sale-section" id="flash-sale">
+                <div class="flash-sale-container">
+                    <div class="flash-sale-inner">
+                        <!-- Info Panel -->
+                        <div class="flash-sale-info">
+                            <span class="sale-tag">LIMITED OFFERS PRIVÉ</span>
+                            <h2 class="sale-title">The Mid-Season Private Event</h2>
+                            <p class="sale-text">Gain exclusive, password-only access to our archived bespoke items at unprecedented rates. Available only for the next few hours.</p>
+                            
+                            <!-- Premium Countdown Timer -->
+                            <div class="countdown-timer" id="countdown-clock">
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-hours">00</span>
+                                    <span class="time-lbl">HOURS</span>
+                                </div>
+                                <div class="time-separator">:</div>
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-mins">00</span>
+                                    <span class="time-lbl">MINUTES</span>
+                                </div>
+                                <div class="time-separator">:</div>
+                                <div class="time-box">
+                                    <span class="time-num" id="cd-secs">00</span>
+                                    <span class="time-lbl">SECONDS</span>
+                                </div>
+                            </div>
+
+                            <a href="#trending" class="btn btn-luxury-gold hover-magnetic">UNVEIL EDITIONS <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                        
+                        <!-- Spotlight Product Spotlight -->
+                        <div class="flash-sale-spotlight">
+                            <div class="spotlight-card">
+                                <div class="spotlight-img-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=600" alt="Bespoke Crocodile Bag" class="spotlight-img" loading="lazy">
+                                    <span class="spotlight-badge">-20% PRIVÉ</span>
+                                </div>
+                                <div class="spotlight-details">
+                                    <h3 class="spotlight-product-name">TERRA Crocodile Shoulder Bag</h3>
+                                    <div class="spotlight-price">
+                                        <span class="price-old">$1,450.00</span>
+                                        <span class="price-new text-gold">$1,150.00</span>
+                                    </div>
+                                    <button class="btn btn-luxury-black spotlight-add-btn quick-add-btn" data-id="5">ACQUIRE INSTANTLY</button>
+                                </div>
+                            </div>
+                            <div class="spotlight-blurry-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Fashion Lookbook Section (Pinterest-Style Masonry + Glowing Hotspots) -->
+            <section class="lookbook-section" id="lookbook">
+                <div class="section-container">
+                    <div class="section-header-centered">
+                        <span class="section-pre-title">STYLING DIRECTORY</span>
+                        <h2 class="section-main-title text-black">Couture Lookbook</h2>
+                        <div class="section-gold-divider"></div>
+                        <p class="section-intro-text">Hover or tap on the golden coordinate markers on our key style edit to instantly view detailed styling descriptions and purchase pieces.</p>
+                    </div>
+                    
+                    <!-- Pinterest Masonry Layout -->
+                    <div class="lookbook-masonry">
+                        <!-- Column 1 -->
+                        <div class="lookbook-col col-1">
+                            <div class="lookbook-card height-tall">
+                                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=600" alt="Aesthetic look" class="lookbook-img" loading="lazy">
+                                <div class="lookbook-overlay">
+                                    <span class="lookbook-tag">OUTFIT 01</span>
+                                    <h3 class="lookbook-title">Sculpted Minimalist</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Column 2 (Main Interactive Hotspot Block) -->
+                        <div class="lookbook-col col-2 flex-grow-2">
+                            <div class="lookbook-card interactive-card height-huge">
+                                <img src="assets/lookbook.webp" alt="AURA Master Drape Lookbook" class="lookbook-img interactive-lookbook-img">
+                                
+                                <!-- Hotspot 1: Drape Dress -->
+                                <div class="lookbook-hotspot hotspot-dress" style="top: 35%; left: 45%;">
+                                    <button class="hotspot-pin-btn" aria-label="View Dress Hotspot"></button>
+                                    <div class="hotspot-popover glass-card">
+                                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=200" alt="Pleated Midi Dress" class="popover-img">
+                                        <div class="popover-details">
+                                            <h4>Asymmetrical Drape Dress</h4>
+                                            <span class="popover-price">$620.00</span>
+                                            <button class="popover-add-btn quick-add-btn" data-id="2">Quick Add</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Hotspot 2: Pearl Earrings -->
+                                <div class="lookbook-hotspot hotspot-earrings" style="top: 20%; left: 52%;">
+                                    <button class="hotspot-pin-btn" aria-label="View Earrings Hotspot"></button>
+                                    <div class="hotspot-popover glass-card">
+                                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=200" alt="Pearl Drop Earrings" class="popover-img">
+                                        <div class="popover-details">
+                                            <h4>Pearl Drop Earrings</h4>
+                                            <span class="popover-price">$350.00</span>
+                                            <button class="popover-add-btn quick-add-btn" data-id="7">Quick Add</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Hotspot 3: Minimal Loafers -->
+                                <div class="lookbook-hotspot hotspot-loafers" style="top: 85%; left: 48%;">
+                                    <button class="hotspot-pin-btn" aria-label="View Loafers Hotspot"></button>
+                                    <div class="hotspot-popover glass-card">
+                                        <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?q=80&w=200" alt="Minimal Leather Loafers" class="popover-img">
+                                        <div class="popover-details">
+                                            <h4>Minimal Leather Loafers</h4>
+                                            <span class="popover-price">$680.00</span>
+                                            <button class="popover-add-btn quick-add-btn" data-id="6">Quick Add</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="lookbook-col col-3">
+                            <div class="lookbook-card height-medium">
+                                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=600" alt="Pleated accessories edit" class="lookbook-img" loading="lazy">
+                                <div class="lookbook-overlay">
+                                    <span class="lookbook-tag">OUTFIT 02</span>
+                                    <h3 class="lookbook-title">Beige Silhouette</h3>
+                                </div>
+                            </div>
+                            <div class="lookbook-card height-tall">
+                                <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?q=80&w=600" alt="Chic pose" class="lookbook-img" loading="lazy">
+                                <div class="lookbook-overlay">
+                                    <span class="lookbook-tag">OUTFIT 03</span>
+                                    <h3 class="lookbook-title">Pleated Structured</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. Testimonials Section (Glassmorphism + Smooth Transitions) -->
+            <section class="testimonials-section">
+                <div class="section-container">
+                    <div class="swiper testimonials-swiper">
+                        <div class="swiper-wrapper">
+                            <!-- Testimonial 1 -->
+                            <div class="swiper-slide testimonial-slide">
+                                <div class="testimonial-card glass-card">
+                                    <div class="rating-stars text-gold">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-quote">"The structural precision of the Trench Coat is unparalleled. The fabric flows with extraordinary weight and elegance. Truly a masterpiece of minimalist haute couture."</p>
+                                    <div class="testimonial-client">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150" alt="Client Avatar 1" class="client-avatar" loading="lazy">
+                                        <div class="client-info">
+                                            <h4 class="client-name">Hélene de Beauvoir</h4>
+                                            <span class="client-role">Parisian Art Director</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Testimonial 2 -->
+                            <div class="swiper-slide testimonial-slide">
+                                <div class="testimonial-card glass-card">
+                                    <div class="rating-stars text-gold">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="testimonial-quote">"Incredible customer support. The private sizing appointment was extremely helpful, and the pieces fit with bespoke tailoring level accuracy. A premium brand experience."</p>
+                                    <div class="testimonial-client">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150" alt="Client Avatar 2" class="client-avatar" loading="lazy">
+                                        <div class="client-info">
+                                            <h4 class="client-name">Julian Vance</h4>
+                                            <span class="client-role">Luxury Retail Advisor</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination testimonial-pagination"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Instagram Feed Section -->
+            <section class="instagram-section">
+                <div class="section-container-fluid">
+                    <div class="section-header-centered">
+                        <span class="section-pre-title">INSTAGRAM GALLERY</span>
+                        <h2 class="section-main-title text-black">Shop the Feed</h2>
+                        <div class="section-gold-divider"></div>
+                        <a href="404.html" class="instagram-handle text-gold">@AURA_HAUTECOUTURE</a>
+                    </div>
+                    
+                    <!-- Instagram Grid -->
+                    <div class="instagram-grid">
+                        <!-- Item 1 -->
+                        <a href="404.html" class="instagram-item">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=500" alt="Insta Post 1" class="instagram-img" loading="lazy">
+                            <div class="instagram-overlay">
+                                <div class="instagram-overlay-info">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>2.4k Likes</span>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Item 2 -->
+                        <a href="404.html" class="instagram-item">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=500" alt="Insta Post 2" class="instagram-img" loading="lazy">
+                            <div class="instagram-overlay">
+                                <div class="instagram-overlay-info">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>1.8k Likes</span>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Item 3 -->
+                        <a href="404.html" class="instagram-item">
+                            <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?q=80&w=500" alt="Insta Post 3" class="instagram-img" loading="lazy">
+                            <div class="instagram-overlay">
+                                <div class="instagram-overlay-info">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>3.1k Likes</span>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Item 4 -->
+                        <a href="404.html" class="instagram-item">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=500" alt="Insta Post 4" class="instagram-img" loading="lazy">
+                            <div class="instagram-overlay">
+                                <div class="instagram-overlay-info">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>4.2k Likes</span>
+                                </div>
+                            </div>
+                        </a>
+                        <!-- Item 5 -->
+                        <a href="404.html" class="instagram-item">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=500" alt="Insta Post 5" class="instagram-img" loading="lazy">
+                            <div class="instagram-overlay">
+                                <div class="instagram-overlay-info">
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <span>2.9k Likes</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Newsletter Section (Elegant Form, Minimal Gradient) -->
+            <section class="newsletter-section" id="newsletter">
+                <div class="newsletter-container glass-card">
+                    <div class="newsletter-inner">
+                        <span class="newsletter-tag">AURA NEWSLETTER</span>
+                        <h2 class="newsletter-title">Subscribe for Elite Updates</h2>
+                        <p class="newsletter-subtitle">Join the inner circle of AURA and receive priority notifications, private archives, and seasonal lookup books.</p>
+                        
+                        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault();">
+                            <div class="newsletter-input-group">
+                                <input type="email" class="newsletter-input" placeholder="YOUR EMAIL ADDRESS" required autocomplete="off">
+                                <button type="submit" class="btn btn-newsletter-submit">SUBSCRIBE <i class="fa-solid fa-arrow-right-long"></i></button>
+                            </div>
+                            <!-- Subtle custom animations for feedback -->
+                            <div class="newsletter-feedback-msg" id="newsletter-feedback">Thank you for joining our exclusive fashion journal.</div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Footer -->
+            <footer class="luxury-footer">
+                <div class="footer-container">
+                    <div class="footer-grid">
+                        <!-- Column 1: Brand Info -->
+                        <div class="footer-col brand-col">
+                            <h3 class="footer-logo"><img src="stackly.webp" alt="Stackly Logo" class="footer-logo-img" style="height: 55px; width: auto;"></h3>
+                            <p class="footer-description">A luxury fashion ecosystem offering meticulously curated garments engineered with artisanal precision, minimal geometries, and neutral aesthetic structures.</p>
+                            <div class="footer-socials">
+                                <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="404.html" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                                <a href="404.html" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                                <a href="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                        
+                        <!-- Column 2: Quick Links -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">SHOP DIRECTORY</h4>
+                            <ul class="footer-links">
+                                <li><a href="#trending" data-filter="all">The Whole Collection</a></li>
+                                <li><a href="#trending" data-filter="clothing">Haute Couture Garments</a></li>
+                                <li><a href="#trending" data-filter="bags">Minimalist Leather Bags</a></li>
+                                <li><a href="#trending" data-filter="shoes">Handcrafted Footwear</a></li>
+                                <li><a href="#trending" data-filter="accessories">Fine Gold Accessories</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Column 3: Customer Care -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">CUSTOMER SERVICES</h4>
+                            <ul class="footer-links">
+                                <li><a href="#newsletter">Join Aura Circle</a></li>
+                                <li><a href="#">Bespoke Fitting Booking</a></li>
+                                <li><a href="#">Premium Courier Shipping</a></li>
+                                <li><a href="#">Bespoke Return Policies</a></li>
+                                <li><a href="#">Order Tracking System</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Column 4: Contact -->
+                        <div class="footer-col">
+                            <h4 class="footer-title">THE ARCHIVE</h4>
+                            <address class="footer-contact-info">
+                                <p><i class="fa-solid fa-location-dot"></i> Suite 42, Avenue Montaigne, Paris, France</p>
+                                <p><i class="fa-solid fa-phone"></i> +33 (0) 1 45 67 89 00</p>
+                                <p><i class="fa-solid fa-envelope"></i> clientrelations@aura-haute.com</p>
+                                <p><i class="fa-solid fa-clock"></i> Mon - Sat: 10:00 AM - 7:00 PM</p>
+                            </address>
+                        </div>
+                    </div>
+                    
+                    <!-- Footer Divider -->
+                    <div class="footer-divider"></div>
+                    
+                    <!-- Footer Bottom Section -->
+                    <div class="footer-bottom">
+                        <p class="footer-copyright">© 2026 AURA CO. ALL RIGHTS RESERVED. POWERED BY HAUGHTINESS.</p>
+                        
+                        <!-- Premium Minimal Payment SVGs -->
+                        <div class="payment-methods">
+                            <i class="fa-brands fa-cc-visa"></i>
+                            <i class="fa-brands fa-cc-mastercard"></i>
+                            <i class="fa-brands fa-cc-amex"></i>
+                            <i class="fa-brands fa-cc-apple-pay"></i>
+                            <i class="fa-brands fa-cc-paypal"></i>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>SHOPPING BAG (<span id="cart-drawer-count">0</span>)</h3>
+            <button class="close-cart-btn" id="close-cart" aria-label="Close Shopping Bag">&times;</button>
+        </div>
+        
+        <!-- Cart Drawer Body -->
+        <div class="cart-drawer-body">
+            <!-- Free Shipping Progress Bar -->
+            <div class="free-shipping-tracker">
+                <p class="shipping-tracker-msg" id="shipping-tracker-msg">You are $200 away from Free Courier Delivery.</p>
+                <div class="tracker-progress-bar">
+                    <div class="tracker-progress-fill" id="tracker-progress-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div class="cart-items-wrapper" id="cart-items-list">
+                <!-- If Cart Empty -->
+                <div class="cart-empty-state" id="cart-empty-state">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your luxury shopping bag is empty.</p>
+                    <a href="#trending" class="btn btn-luxury-black hover-magnetic" id="drawer-continue-shopping">EXPLORE EDITIONS</a>
+                </div>
+                <!-- Dynamic Items Inserted Here by JS -->
+            </div>
+        </div>
+
+        <!-- Cart Drawer Footer -->
+        <div class="cart-drawer-footer" id="cart-drawer-footer">
+            <div class="cart-subtotal-row">
+                <span class="subtotal-label">SUBTOTAL</span>
+                <span class="subtotal-amount" id="cart-subtotal-amount">$0.00</span>
+            </div>
+            <p class="cart-tax-shipping-info">Shipping and taxes calculated at private checkout.</p>
+            <button class="btn btn-luxury-black checkout-btn hover-magnetic" id="checkout-btn">PROCEED TO SECURE CHECKOUT</button>
+            <button class="btn btn-luxury-transparent continue-shopping-btn" id="continue-shopping">CONTINUE ACQUISITION</button>
+        </div>
+    </div>
+
+    <!-- Quick View Product Modal -->
+    <div class="quickview-modal" id="quickview-modal">
+        <div class="quickview-overlay" id="quickview-overlay"></div>
+        <div class="quickview-container glass-card">
+            <button class="close-quickview-btn" id="close-quickview" aria-label="Close product view">&times;</button>
+            <div class="quickview-content-grid">
+                <!-- Left: Interactive Images -->
+                <div class="quickview-gallery">
+                    <div class="quickview-main-image-wrapper">
+                        <img src="" alt="" id="qv-main-img" class="qv-main-img">
+                    </div>
+                </div>
+                
+                <!-- Right: Product Information details -->
+                <div class="quickview-details">
+                    <span class="qv-brand" id="qv-brand">AURA</span>
+                    <h2 class="qv-title" id="qv-title">Product Name</h2>
+                    
+                    <div class="qv-rating-row">
+                        <div class="rating-stars text-gold" id="qv-stars">
+                            <!-- JS will inject stars -->
+                        </div>
+                        <span class="qv-review-count">(12 client reviews)</span>
+                    </div>
+
+                    <div class="qv-price-row">
+                        <span class="qv-price-old" id="qv-price-old"></span>
+                        <span class="qv-price-new text-gold" id="qv-price-new">$0.00</span>
+                    </div>
+
+                    <p class="qv-description" id="qv-description">Extremely premium structural detail with minimal styling, designed in organic neutral materials and carefully curated to ensure unmatched tailoring standards.</p>
+
+                    <!-- Option Swatches -->
+                    <div class="qv-options">
+                        <!-- Color Swatches -->
+                        <div class="qv-option-group">
+                            <span class="option-title">FINISH COUTURE</span>
+                            <div class="swatches-row">
+                                <button class="swatch-btn active color-swatch" style="background-color: #f5f1eb;" data-value="Beige" aria-label="Beige color selection"></button>
+                                <button class="swatch-btn color-swatch" style="background-color: #111111;" data-value="Noir" aria-label="Noir color selection"></button>
+                                <button class="swatch-btn color-swatch" style="background-color: #c8a96b;" data-value="Gold" aria-label="Gold color selection"></button>
+                            </div>
+                        </div>
+                        
+                        <!-- Size Selector -->
+                        <div class="qv-option-group">
+                            <span class="option-title">SIZE</span>
+                            <div class="swatches-row size-swatches">
+                                <button class="swatch-btn size-swatch" data-value="S">S</button>
+                                <button class="swatch-btn active size-swatch" data-value="M">M</button>
+                                <button class="swatch-btn size-swatch" data-value="L">L</button>
+                                <button class="swatch-btn size-swatch" data-value="XL">XL</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity and Add to Cart -->
+                    <div class="qv-buy-actions">
+                        <div class="quantity-input-group">
+                            <button class="quantity-change-btn" id="qv-qty-minus" aria-label="Reduce quantity"><i class="fa-solid fa-minus"></i></button>
+                            <input type="number" class="quantity-val" id="qv-qty-val" value="1" min="1" readonly>
+                            <button class="quantity-change-btn" id="qv-qty-plus" aria-label="Increase quantity"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <button class="btn btn-luxury-black qv-add-to-cart-btn" id="qv-add-to-cart-action">ACQUIRE PIECE</button>
+                    </div>
+
+                    <!-- Extra details -->
+                    <div class="qv-extra-meta">
+                        <p><strong>SKU:</strong> <span id="qv-sku">AR-420-B</span></p>
+                        <p><strong>Category:</strong> <span id="qv-category">Haute Couture</span></p>
+                        <p><strong>Courier Shipping:</strong> Worldwide complimentary express delivery over $500.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Persistent Add-To-Cart Notification Alert -->
+    <div class="sticky-cart-alert" id="sticky-cart-alert">
+        <div class="alert-content">
+            <i class="fa-solid fa-circle-check text-gold"></i>
+            <span class="alert-text">Garment successfully acquired to your Shopping Bag.</span>
+        </div>
+        <button class="btn-text-luxury alert-drawer-open-btn" id="alert-drawer-open">VIEW BAG</button>
+    </div>
+
+    <!-- External Core JS Libraries via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    
+    <!-- Custom JS Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

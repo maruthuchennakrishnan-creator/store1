@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Role - Stackly | Luxury Fashion</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f1eb 0%, #e8e3db 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .role-selection-container {
+            width: 100%;
+            max-width: 900px;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .role-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .role-logo {
+            height: 70px;
+            width: auto;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .role-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .role-header p {
+            color: #666;
+            font-size: 18px;
+            letter-spacing: 0.3px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .role-cards-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .role-card {
+            background: white;
+            border-radius: 15px;
+            padding: 50px 40px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .role-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #c8a96b 0%, #a88a4e 100%);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.4s ease;
+        }
+
+        .role-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            border-color: #c8a96b;
+        }
+
+        .role-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .role-icon {
+            font-size: 60px;
+            color: #c8a96b;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .role-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .role-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .role-features {
+            text-align: left;
+            margin-bottom: 40px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .role-features h4 {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .role-features ul {
+            list-style: none;
+        }
+
+        .role-features li {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .role-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #c8a96b;
+            font-weight: bold;
+        }
+
+        .role-btn {
+            width: 100%;
+            padding: 16px;
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .role-btn:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .role-card.selected .role-btn {
+            background: #c8a96b;
+        }
+
+        .role-card.selected .role-btn:hover {
+            background: #a88a4e;
+        }
+
+        .logout-link {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .logout-link a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .logout-link a:hover {
+            color: #c8a96b;
+        }
+
+        .back-to-home {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .back-to-home a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .back-to-home a:hover {
+            color: #c8a96b;
+        }
+
+        @media (max-width: 768px) {
+            .role-header h1 {
+                font-size: 36px;
+            }
+
+            .role-header p {
+                font-size: 16px;
+            }
+
+            .role-cards-wrapper {
+                gap: 25px;
+            }
+
+            .role-card {
+                padding: 40px 30px;
+            }
+
+            .role-card h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-to-home">
+        <i class="fa-solid fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="role-selection-container">
+        <div class="role-header">
+            <img src="assets/stackly.webp" alt="Stackly Logo" class="role-logo">
+            <h1>Choose Your Role</h1>
+            <p>Select how you want to experience Stackly and unlock features tailored to your journey</p>
+        </div>
+
+        <div class="role-cards-wrapper">
+            <!-- Customer Role -->
+            <div class="role-card" onclick="selectRole('customer', event)">
+                <div class="role-icon">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                </div>
+                <h2>Customer</h2>
+                <p class="role-description">
+                    Explore our curated luxury collection, enjoy exclusive deals, and build your personal style portfolio
+                </p>
+                <div class="role-features">
+                    <h4>You'll Get Access To:</h4>
+                    <ul>
+                        <li>Browse exclusive luxury items</li>
+                        <li>Wishlist and personal recommendations</li>
+                        <li>Order history and tracking</li>
+                        <li>VIP member benefits</li>
+                        <li>Early access to new collections</li>
+                    </ul>
+                </div>
+                <button class="role-btn">Continue as Customer</button>
+            </div>
+
+            <!-- Vendor/Admin Role -->
+            <div class="role-card" onclick="selectRole('vendor', event)">
+                <div class="role-icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h2>Vendor/Admin</h2>
+                <p class="role-description">
+                    Manage your storefront, analytics, inventory, and connect with thousands of luxury fashion enthusiasts
+                </p>
+                <div class="role-features">
+                    <h4>You'll Get Access To:</h4>
+                    <ul>
+                        <li>Store management dashboard</li>
+                        <li>Inventory and product control</li>
+                        <li>Sales analytics and reports</li>
+                        <li>Order management system</li>
+                        <li>Customer communication tools</li>
+                    </ul>
+                </div>
+                <button class="role-btn">Continue as Vendor</button>
+            </div>
+        </div>
+
+        <div class="logout-link">
+            <a href="login.html">Not you? Sign in with a different account</a>
+        </div>
+    </div>
+
+    <script>
+        function selectRole(role, event) {
+            event.preventDefault();
+
+            // Remove selected class from all cards
+            const cards = document.querySelectorAll('.role-card');
+            cards.forEach(card => card.classList.remove('selected'));
+
+            // Add selected class to clicked card
+            event.currentTarget.classList.add('selected');
+
+            // Store selected role
+            const user = JSON.parse(localStorage.getItem('user'));
+            user.role = role;
+            localStorage.setItem('user', JSON.stringify(user));
+
+            // Redirect to appropriate dashboard
+            if (role === 'customer') {
+                setTimeout(() => {
+                    window.location.href = 'customer-dashboard.html';
+                }, 300);
+            } else if (role === 'vendor') {
+                setTimeout(() => {
+                    window.location.href = 'vendor-dashboard.html';
+                }, 300);
+            }
+        }
+    </script>
+</body>
+</html>
